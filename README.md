@@ -33,6 +33,11 @@ Document-prepare-skill/
 
 ---
 
+
+
+https://github.com/user-attachments/assets/8457f968-f002-4047-b9fc-0d2aebcadc8c
+
+
 ## Supported Documents
 
 | Stage | Documents | Purpose |
